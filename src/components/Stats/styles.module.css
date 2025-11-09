@@ -1,0 +1,41 @@
+.Stats {
+    width: 100%;
+}
+
+.Stats-items {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 2rem;
+    width: 100%;
+}
+
+.Stats-item {
+    display: flex;
+    flex-direction: column;
+    gap: 0.5rem;
+}
+
+.Stats-label {
+    font-size: 0.875rem;
+    color: #666;
+    font-weight: 500;
+    line-height: 1.4;
+}
+
+.Stats-value {
+    font-size: 2rem;
+    font-weight: 700;
+    color: #007bff;
+    line-height: 1.2;
+}
+
+@media (max-width: 768px) {
+    .Stats-items {
+        grid-template-columns: 1fr;
+        gap: 1.5rem;
+    }
+
+    .Stats-value {
+        font-size: 1.5rem;
+    }
+}

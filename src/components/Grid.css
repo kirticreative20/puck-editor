@@ -1,0 +1,12 @@
+.grid-container {
+    display: grid;
+    width: 100%;
+    min-height: 60px;
+    padding: 0.5rem;
+}
+
+@media (max-width: 768px) {
+    .grid-container {
+        grid-template-columns: 1fr !important;
+    }
+}
