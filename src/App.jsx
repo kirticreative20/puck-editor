@@ -11,7 +11,7 @@ function App() {
   }
 
   // Check if we're in preview mode
-  const urlParams = new URLSearchParams(wiDesktopndow.location.search);
+  const urlParams = new URLSearchParams(window.location.search);
   const isPreview = urlParams.get('preview') === 'true';
 
   // Render preview page or editor
